@@ -10,7 +10,7 @@ seguridad web (OWASP Top 10) y evaluación de sistemas que usan IA.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-movil.svg">
-  <img src="assets/terminal.svg" width="860" alt="Terminal que corre las pruebas de seis proyectos: Integrador de webhooks, 115 pruebas y 94 % de cobertura, y Newman con 13 aserciones sin fallos; NexusFlow, 373 pruebas y 88 % de cobertura; DataPulse, 327 pruebas y 91 %; Laboratorio de defensa, 77 pruebas y 7 ataques que entran en la versión vulnerable y fallan en la endurecida; Triaje de solicitudes, categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas">
+  <img src="assets/terminal.svg" width="860" alt="Terminal que corre las pruebas de seis proyectos: Integrador de webhooks, 123 pruebas y 95 % de cobertura, y Newman con 13 aserciones sin fallos; NexusFlow, 404 pruebas y 88 % de cobertura; DataPulse, 355 pruebas y 96 %; Laboratorio de defensa, 86 pruebas y 7 ataques que entran en la versión vulnerable y fallan en la endurecida; Triaje de solicitudes, categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas">
 </picture>
 
 **Demos en vivo:** [StoryLens QA](https://storylens-qa.onrender.com) ·
@@ -113,7 +113,7 @@ Cada repositorio trae pruebas automáticas, CI en cada push y capturas del siste
 | Accesibilidad | axe en las pruebas de componentes y de punta a punta, contra WCAG 2.1 AA | [StoryLens QA](https://github.com/JuanSGarciaC/storylens-qa) |
 | Carga y recuperación | k6 sobre ejecuciones concurrentes y límites de uso; copia de PostgreSQL con restauración verificada en el CI | [NexusFlow](https://github.com/JuanSGarciaC/nexusflow) |
 | Calidad de datos | Validación con cuarentena, pruebas de dbt y conciliación de totales contra la fuente | [DataPulse](https://github.com/JuanSGarciaC/datapulse) |
-| Seguridad web | Siete ataques del OWASP Top 10, cada uno con su CWE, automatizados contra una versión vulnerable y otra endurecida, con prueba objetiva de éxito (77 pruebas de backend y 22 en navegador) | [Laboratorio de defensa](https://github.com/JuanSGarciaC/laboratorio-defensa) |
+| Seguridad web | Siete ataques del OWASP Top 10, cada uno con su CWE, automatizados contra una versión vulnerable y otra endurecida, con prueba objetiva de éxito (86 pruebas de backend y 23 en navegador) | [Laboratorio de defensa](https://github.com/JuanSGarciaC/laboratorio-defensa) |
 | Seguridad en el CI | Auditoría de dependencias (pip-audit), análisis estático (Bandit), imágenes Docker (Trivy) y secretos en el historial (gitleaks) | [NexusFlow](https://github.com/JuanSGarciaC/nexusflow) · [DataPulse](https://github.com/JuanSGarciaC/datapulse) · [StoryLens QA](https://github.com/JuanSGarciaC/storylens-qa) |
 | Sistemas con IA | Conjunto etiquetado a mano, métricas por clase, revisión humana, inyección de instrucciones y evals con juez | [Triaje de solicitudes](https://github.com/JuanSGarciaC/triaje-solicitudes) · [StoryLens QA](https://github.com/JuanSGarciaC/storylens-qa) · [Cortex Agent](https://github.com/JuanSGarciaC/cortex-agent) |
 
@@ -121,10 +121,10 @@ Cada repositorio trae pruebas automáticas, CI en cada push y capturas del siste
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cobertura-oscuro-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/cobertura-claro-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cobertura-oscuro.svg">
-  <img src="assets/cobertura-claro.svg" width="860" alt="Gráfica de cobertura en escala de 0 a 100 %: Integrador de webhooks 94 %; DataPulse 91 % con mínimo exigido 90 %; backend de NexusFlow 88 % con mínimo exigido 85 %">
+  <img src="assets/cobertura-claro.svg" width="860" alt="Gráfica de cobertura en escala de 0 a 100 %: Integrador de webhooks 95 %; DataPulse 96 % con mínimo exigido 90 %; backend de NexusFlow 88 % con mínimo exigido 85 %">
 </picture>
 
-Cobertura medida en el CI: 94 % en el Integrador de webhooks, 91 % en DataPulse (mínimo exigido 90 %) y 88 % en el backend de NexusFlow (mínimo exigido 85 %).
+Cobertura medida en el CI: 95 % en el Integrador de webhooks, 96 % en DataPulse (mínimo exigido 90 %) y 88 % en el backend de NexusFlow (mínimo exigido 85 %).
 
 ## IA con respaldo y evaluación medida
 

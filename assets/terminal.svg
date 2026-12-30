@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="394" viewBox="0 0 860 394" role="img" aria-labelledby="t d" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">
 <title id="t">Terminal con las pruebas de los proyectos</title>
-<desc id="d">Integrador de webhooks: 115 pruebas pasan, cobertura 94 %; Newman: 13 peticiones, 13 aserciones, 0 fallos. NexusFlow: 373 pruebas, cobertura 88 % con mínimo 85 %. DataPulse: 327 pruebas, cobertura 91 % con mínimo 90 %. Laboratorio de defensa: 77 pruebas; los 7 ataques entran en la versión vulnerable y fallan en la endurecida. Triaje de solicitudes: categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas.</desc>
+<desc id="d">Integrador de webhooks: 123 pruebas pasan, cobertura 95 %; Newman: 13 peticiones, 13 aserciones, 0 fallos. NexusFlow: 404 pruebas, cobertura 88 % con mínimo 85 %. DataPulse: 355 pruebas, cobertura 96 % con mínimo 90 %. Laboratorio de defensa: 86 pruebas; los 7 ataques entran en la versión vulnerable y fallan en la endurecida. Triaje de solicitudes: categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas.</desc>
 <style>
 .c{animation:type 1s both}
 .o,.p{animation:show .25s ease-out both}
@@ -21,7 +21,7 @@
 <text class="p" style="animation-delay:0.5s" x="20" y="68" textLength="176.40" lengthAdjust="spacing"><tspan fill="#58a6ff">integrador-webhooks</tspan><tspan fill="#9198a1"> $</tspan></text>
 <text x="204.80" y="68" fill="#e6edf3" textLength="134.40" lengthAdjust="spacing">pytest --cov=app</text>
 <rect class="c" style="transform:translateX(134.40px);animation-delay:0.5s;animation-duration:0.45s;animation-timing-function:steps(17,jump-none)" x="203.80" y="53" width="148.40" height="20" fill="#0d1117"/>
-<text class="o" style="animation-delay:1.20s" x="20" y="90" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 115 passed · cobertura 94 %</text>
+<text class="o" style="animation-delay:1.20s" x="20" y="90" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 123 passed · cobertura 95 %</text>
 </g>
 <g>
 <text class="p" style="animation-delay:1.65s" x="20" y="120" textLength="176.40" lengthAdjust="spacing"><tspan fill="#58a6ff">integrador-webhooks</tspan><tspan fill="#9198a1"> $</tspan></text>
@@ -33,19 +33,19 @@
 <text class="p" style="animation-delay:3.97s" x="20" y="172" textLength="92.40" lengthAdjust="spacing"><tspan fill="#58a6ff">nexusflow</tspan><tspan fill="#9198a1"> $</tspan></text>
 <text x="120.80" y="172" fill="#e6edf3" textLength="159.60" lengthAdjust="spacing">uv run pytest --cov</text>
 <rect class="c" style="transform:translateX(159.60px);animation-delay:3.97s;animation-duration:0.53s;animation-timing-function:steps(20,jump-none)" x="119.80" y="157" width="173.60" height="20" fill="#0d1117"/>
-<text class="o" style="animation-delay:4.75s" x="20" y="194" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 373 passed · cobertura 88 % (mínimo exigido 85 %)</text>
+<text class="o" style="animation-delay:4.75s" x="20" y="194" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 404 passed · cobertura 88 % (mínimo exigido 85 %)</text>
 </g>
 <g>
 <text class="p" style="animation-delay:5.20s" x="20" y="224" textLength="92.40" lengthAdjust="spacing"><tspan fill="#58a6ff">datapulse</tspan><tspan fill="#9198a1"> $</tspan></text>
 <text x="120.80" y="224" fill="#e6edf3" textLength="327.60" lengthAdjust="spacing">uv run pytest --cov --cov-fail-under=90</text>
 <rect class="c" style="transform:translateX(327.60px);animation-delay:5.20s;animation-duration:1.09s;animation-timing-function:steps(40,jump-none)" x="119.80" y="209" width="341.60" height="20" fill="#0d1117"/>
-<text class="o" style="animation-delay:6.54s" x="20" y="246" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 327 pruebas · cobertura 91 % (mínimo exigido 90 %)</text>
+<text class="o" style="animation-delay:6.54s" x="20" y="246" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 355 pruebas · cobertura 96 % (mínimo exigido 90 %)</text>
 </g>
 <g>
 <text class="p" style="animation-delay:6.99s" x="20" y="276" textLength="176.40" lengthAdjust="spacing"><tspan fill="#58a6ff">laboratorio-defensa</tspan><tspan fill="#9198a1"> $</tspan></text>
 <text x="204.80" y="276" fill="#e6edf3" textLength="75.60" lengthAdjust="spacing">pytest -q</text>
 <rect class="c" style="transform:translateX(75.60px);animation-delay:6.99s;animation-duration:0.25s;animation-timing-function:steps(10,jump-none)" x="203.80" y="261" width="89.60" height="20" fill="#0d1117"/>
-<text class="o" style="animation-delay:7.49s" x="20" y="298" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 77 passed · 7 ataques: entran en la versión vulnerable, fallan en la endurecida</text>
+<text class="o" style="animation-delay:7.49s" x="20" y="298" fill="#9198a1" xml:space="preserve"><tspan fill="#3fb950">✓</tspan> 86 passed · 7 ataques: entran en la versión vulnerable, fallan en la endurecida</text>
 </g>
 <g>
 <text class="p" style="animation-delay:7.94s" x="20" y="328" textLength="168.00" lengthAdjust="spacing"><tspan fill="#58a6ff">triaje-solicitudes</tspan><tspan fill="#9198a1"> $</tspan></text>
