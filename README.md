@@ -10,7 +10,7 @@ seguridad web (OWASP Top 10) y evaluación de sistemas que usan IA.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-movil.svg">
-  <img src="assets/terminal.svg" width="860" alt="Terminal que corre las pruebas de seis proyectos: Integrador de webhooks, 123 pruebas y 95 % de cobertura, y Newman con 13 aserciones sin fallos; NexusFlow, 404 pruebas y 88 % de cobertura; DataPulse, 355 pruebas y 96 %; Laboratorio de defensa, 86 pruebas y 7 ataques que entran en la versión vulnerable y fallan en la endurecida; Triaje de solicitudes, categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas">
+  <img src="assets/terminal.svg" width="860" alt="Terminal que corre las pruebas de seis proyectos: Integrador de webhooks, 124 pruebas y 95 % de cobertura, y Newman con 13 aserciones sin fallos; NexusFlow, 404 pruebas y 88 % de cobertura; DataPulse, 357 pruebas y 96 %; Laboratorio de defensa, 86 pruebas y 7 ataques que entran en la versión vulnerable y fallan en la endurecida; Triaje de solicitudes, categoría correcta en 9 de 10 casos con Gemini y 6 de 10 con reglas">
 </picture>
 
 **Demos en vivo:** [StoryLens QA](https://storylens-qa.onrender.com) ·
