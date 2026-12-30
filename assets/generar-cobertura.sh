@@ -8,7 +8,7 @@ out=$1; theme=$2; modo=${3:-ancho}
 if [ "$theme" = dark ]; then TX=#e6edf3; MU=#9198a1; TR=#21262d; BAR=#3fb950
 else TX=#1f2328; MU=#59636e; TR=#eaeef2; BAR=#1f883d; fi
 # etiqueta|cobertura|mínimo (vacío si no hay)
-rows=("Integrador de webhooks|94|" "DataPulse|91|90" "NexusFlow (backend)|88|85")
+rows=("Integrador de webhooks|95|" "DataPulse|96|90" "NexusFlow (backend)|88|85")
 if [ "$modo" = movil ]; then W=420; BX=0; BW=350; ROW=78; TOP=82; BO=22; LY=14
 else W=860; BX=220; BW=540; ROW=56; TOP=64; BO=0; LY=15; fi
 H=$((TOP + ${#rows[@]}*ROW + BO - 10))
@@ -18,7 +18,7 @@ DUR=1.2; FR=9
 cat <<HDR
 <svg xmlns="http://www.w3.org/2000/svg" width="$W" height="$H" viewBox="0 0 $W $H" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14">
 <title id="t">Cobertura de pruebas medida en el CI</title>
-<desc id="d">Integrador de webhooks 94 %. DataPulse 91 %, mínimo exigido 90 %. Backend de NexusFlow 88 %, mínimo exigido 85 %. Escala de 0 a 100 %.</desc>
+<desc id="d">Integrador de webhooks 95 %. DataPulse 96 %, mínimo exigido 90 %. Backend de NexusFlow 88 %, mínimo exigido 85 %. Escala de 0 a 100 %.</desc>
 <style>
 .b{transform-box:fill-box;transform-origin:0 50%;animation:grow ${DUR}s linear both}
 .f{opacity:0;animation:flash 1s step-end}
